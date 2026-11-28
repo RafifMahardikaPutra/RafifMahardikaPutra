@@ -4,7 +4,7 @@ Saya adalah pengembang perangkat lunak yang berfokus pada pengembangan aplikasi 
 
 #### 🛠️ Skill Utama
 - **Bahasa Pemrograman:**, PHP, SQL
-- **Full-Stack Web:** Laravel, HTML5, CSS3, Tailwind CSS, HTMX
+- **Full-Stack Web:** Laravel, HTML5, CSS3, Tailwind CSS
 - **Data Engineering & Database:** PostgreSQL, MySQL, MongoDB
 - **DevOps & Tools:** Git, GitHub, Postman
 
